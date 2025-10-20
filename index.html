@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="shortcut icon" href="passport.ico" type="image/x-icon">
+  <title>Ajayi David - Profile Card</title>
+  <link rel="stylesheet" href="profilecard.css" />
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+</head>
+<body>
+  <main class="page-wrap">
+    <button
+      id="theme-toggle"
+      aria-label="Toggle dark mode"
+      aria-pressed="false"
+      data-testid="test-theme-toggle"
+      type="button"
+    >
+      🌙 Dark Mode
+    </button>
+
+    <article data-testid="test-profile-card" class="profile-card" aria-label="User Profile Card">
+      <figure class="avatar-container">
+        <img
+          src="passport.jpg"
+          alt="User avatar"
+          data-testid="test-user-avatar"
+          class="avatar"
+        />
+        <figcaption class="avatar-controls">
+
+          <label class="small-label">
+            <!-- Upload image -->
+            <input id="avatar-file-input" type="file" accept="image/*" />
+          </label>
+        </figcaption>
+
+             <nav aria-label="Social Media Links">
+              <p data-testid="test-user-title">Connect with me on social media:</p>
+          <ul data-testid="test-user-social-links" class="social-links">
+
+            <div class="socials-cont">
+                        <i class="fa-brands fa-twitter" style="color: #74C0FC;"></i>
+            <li><a href="https://x.com/lildad_official" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-twitter">Twitter</a></li>
+            </div>
+
+            <div class="socials-cont">
+              <i class="fa-brands fa-github" style="color: #74C0FC;"></i>
+              <li><a href="https://github.com/DavidAjayiA" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-github">GitHub</a></li>
+            </div>
+
+            <div class="socials-cont">
+              <i class="fa-brands fa-linkedin" href="https://www.linkedin.com/in/davidajayi006?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" style="color: #74C0FC;"></i>
+              <li><a href="https://www.linkedin.com/in/davidajayi006?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-linkedin">LinkedIn</a></li>
+            </div>
+
+          </ul>
+        </nav>
+
+      </figure>
+
+
+
+
+      <div class="profile-info">
+        <header>
+          <h2 data-testid="test-user-name">David Ajayi Abimbola</h2>
+          <p data-testid="test-user-title">Aspiring full-stack developer</p>
+        </header>
+
+        <p data-testid="test-user-bio" class="bio">
+          David Ajayi, A creative Aspiring Full-stack Developer passionate about building smart,
+          User-focused web experiences, obsessed with making elegant interfaces, scalable database systems,
+          Backend APIs and sharing knowledge with the community.
+        </p>
+
+        <p class="time">
+           milliseconds:
+          <span data-testid="test-user-time" id="user-time">0</span>
+        </p>
+
+<div class="description-cont">
+
+        <section aria-labelledby="hobbies-heading">
+          <h3 id="hobbies-heading">Hobbies</h3>
+          <ul data-testid="test-user-hobbies">
+            <li>Money</li>
+            <li>Music</li>
+            <li>Movies</li>
+            <li>Eating</li>
+          </ul>
+        </section>
+        
+        <section aria-labelledby="dislikes-heading">
+          <h3 id="dislikes-heading">Dislikes</h3>
+          <ul data-testid="test-user-dislikes">
+            <li>Slow Network</li>
+            <li>Being Broke</li>
+            <li>Iphone XR</li>
+            <li>Empty Promises</li>
+          </ul>
+        </section>
+
+      </div>
+
+
+      </div>
+    </article>
+  </main>
+
+  <script src="profilecard.js"></script>
+</body>
+</html>
