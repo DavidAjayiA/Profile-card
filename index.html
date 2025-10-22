@@ -13,10 +13,27 @@
       integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
       crossorigin="anonymous"
     />
+   <script src="theme.js" defer></script>
 </head>
 <body>
+     <nav class="navbar" role="navigation" aria-label="Main Navigation">
+  <div class="nav-container">
+    <!-- <a href="profilecard.html" class="nav-logo">David Ajayi</a> -->
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-item" data-testid="test-nav-profile">Profile</a></li>
+      <li><a href="about.html" class="nav-item" data-testid="test-nav-about">About</a></li>
+      <li><a href="contact.html" class="nav-item" data-testid="test-nav-contact">Contact</a></li>
+    </ul>
+
+    <button id="darkModeToggle" aria-label="Toggle dark mode" data-testid="test-darkmode-toggle">
+      🌙
+    </button>
+  </div>
+</nav>
+
+
   <main class="page-wrap">
-    <button
+    <!-- <button
       id="theme-toggle"
       aria-label="Toggle dark mode"
       aria-pressed="false"
@@ -24,7 +41,9 @@
       type="button"
     >
       🌙 Dark Mode
-    </button>
+    </button> -->
+
+    
 
     <article data-testid="test-profile-card" class="profile-card" aria-label="User Profile Card">
       <figure class="avatar-container">
@@ -82,7 +101,7 @@
         </p>
 
         <p class="time">
-           milliseconds:
+           Current Time:
           <span data-testid="test-user-time" id="user-time">0</span>
         </p>
 
